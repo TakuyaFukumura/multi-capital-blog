@@ -55,6 +55,33 @@ export default function HumanCapitalInvestingArticle() {
                             </a>
                             。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
                         </p>
+                        <div className="mt-6 space-y-4">
+                            <section aria-labelledby="human-capital-knowledge">
+                                <h3 id="human-capital-knowledge" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                    知識
+                                </h3>
+                                <p>
+                                    業界や専門分野の仕組み、会計や法律の基礎など、物事を理解し判断するための情報や理解です。
+                                </p>
+                            </section>
+                            <section aria-labelledby="human-capital-skills">
+                                <h3 id="human-capital-skills" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                    技能
+                                </h3>
+                                <p>
+                                    文章作成、データ分析、プログラミング、プレゼンテーションなど、知識を具体的な作業に活かす技術です。
+                                </p>
+                            </section>
+                            <section aria-labelledby="human-capital-abilities">
+                                <h3 id="human-capital-abilities" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                    能力
+                                </h3>
+                                <p>
+                                    問題を見つけて解決する力、学び続ける力、周囲と協力して成果を出す力など、
+                                    知識や技能を状況に応じて組み合わせて発揮する力です。
+                                </p>
+                            </section>
+                        </div>
                     </section>
 
                     <section aria-labelledby="human-capital-foundation">
