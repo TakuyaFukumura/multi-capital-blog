@@ -124,6 +124,21 @@ export default function HumanCapitalInvestingArticle() {
                             人的資本の運用方法
                         </h2>
                         <div className="space-y-4">
+                            <section aria-labelledby="human-capital-strategy">
+                                <h3 id="human-capital-strategy" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    人的資本の運用方針・戦略を立てる
+                                </h3>
+                                <p>
+                                    人的資本の運用方針は、どんな働き方や生活を実現したいかを起点に考えます。
+                                    収入の安定性、専門性を深めること、働く時間や場所、健康との両立など、
+                                    自分が優先したいことを整理しましょう。
+                                </p>
+                                <p className="mt-3">
+                                    そのうえで、今持っている知識・技能・能力や生活上の制約を確認し、
+                                    どのポジションで力を活かすか、どの力を伸ばすか、何に備えるかを決めます。
+                                    仕事や生活の状況が変われば方針を見直し、固定的な計画にこだわらないことも大切です。
+                                </p>
+                            </section>
                             <section aria-labelledby="human-capital-where-to-use">
                                 <h3 id="human-capital-where-to-use" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     人的資本を活かすポジションを選択
