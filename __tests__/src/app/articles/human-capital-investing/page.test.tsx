@@ -24,6 +24,8 @@ describe('HumanCapitalInvestingArticle', () => {
                 name: 'Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education',
             }).getAttribute('href')
         ).toBe('https://press.uchicago.edu/ucp/books/book/chicago/H/bo3684031.html');
+        expect(screen.getByRole('heading', {level: 2, name: '人的資本の蓄積方法'})).toBeTruthy();
+        expect(screen.getByText(/学習で得た知識を実務で試し、経験を振り返る/)).toBeTruthy();
         expect(screen.getByRole('heading', {name: '人的資本は「稼ぐ力」の土台'})).toBeTruthy();
         expect(screen.getByRole('heading', {name: '金融資産との組み合わせを考える'})).toBeTruthy();
         expect(screen.getByText(/一般的な考え方を紹介するもので/)).toBeTruthy();

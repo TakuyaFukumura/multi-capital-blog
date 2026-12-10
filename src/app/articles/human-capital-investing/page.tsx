@@ -84,6 +84,21 @@ export default function HumanCapitalInvestingArticle() {
                         </div>
                     </section>
 
+                    <section aria-labelledby="human-capital-accumulation">
+                        <h2 id="human-capital-accumulation" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
+                            人的資本の蓄積方法
+                        </h2>
+                        <p>
+                            人的資本は、学習で得た知識を実務で試し、経験を振り返ることを繰り返す中で蓄積されます。
+                            ITエンジニアなら、新しい技術を小さな開発や業務改善で使い、コードレビューや障害対応から学ぶことが、
+                            技能や問題解決力につながります。
+                        </p>
+                        <p className="mt-3">
+                            同僚との協働や異なる役割への挑戦は、要件整理や合意形成など、知識や技能を状況に応じて活用する力を伸ばします。
+                            健康を保ち、学びと実践を続けられる環境を整えることも大切です。
+                        </p>
+                    </section>
+
                     <section aria-labelledby="human-capital-foundation">
                         <h2 id="human-capital-foundation" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本は「稼ぐ力」の土台
