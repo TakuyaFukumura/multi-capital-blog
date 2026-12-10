@@ -39,6 +39,13 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(managementSection).getByText(/これは仕事の価値の優劣ではなく/)).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 3, name: '自分の希望する働き方と照らす'})).toBeTruthy();
         expect(within(managementSection).getByText(/ITエンジニアも、技術を深める開発職/)).toBeTruthy();
+        const reviewSection = screen.getByRole('region', {name: '年に一度、自分の資本を棚卸しする'});
+        expect(within(reviewSection).getByRole('heading', {level: 3, name: '投資のリバランスにならって注力先を見直す'})).toBeTruthy();
+        expect(within(reviewSection).getByText(/限られた時間や労力をどこに使うか/)).toBeTruthy();
+        expect(within(reviewSection).getByText(/人的資本の場合、知識や技能を数値化して目標比率にそろえるのではなく/)).toBeTruthy();
+        expect(within(reviewSection).getByText(/担当業務やポジションを見直して実践機会を作る/)).toBeTruthy();
+        const protectionSection = screen.getByRole('region', {name: '育てるだけでなく、リスクから守る'});
+        expect(within(protectionSection).queryByText(/扶養する家族がいる場合は/)).toBeNull();
         expect(screen.getByText(/一般的な考え方を紹介するもので/)).toBeTruthy();
         expect(screen.getByRole('link', {name: '← トップへ戻る'}).getAttribute('href')).toBe('/');
     });
