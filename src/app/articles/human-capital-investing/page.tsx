@@ -2,7 +2,7 @@ import type {Metadata} from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "人的資本をどう運用する？",
+    title: "人的資本の運用について（個人版）",
     description: "自分の稼ぐ力を育て、守り、金融資産と組み合わせる考え方を解説します。",
 };
 
@@ -22,7 +22,7 @@ export default function HumanCapitalInvestingArticle() {
                         個人の資産形成
                     </p>
                     <h1 className="mb-4 text-3xl font-bold leading-tight text-gray-900 dark:text-slate-100 sm:text-4xl">
-                        人的資本をどう運用する？
+                        人的資本の運用について（個人版）
                     </h1>
                     <p className="text-lg leading-8 text-gray-600 dark:text-slate-300">
                         自分の「稼ぐ力」を育て、守り、金融資産と組み合わせる

@@ -35,7 +35,7 @@ export default function Home() {
                             href="/articles/human-capital-investing"
                             className="underline decoration-transparent underline-offset-4 hover:decoration-blue-600 dark:hover:decoration-blue-300"
                         >
-                            人的資本をどう運用する？
+                            人的資本の運用について（個人版）
                         </Link>
                     </h3>
                     <p className="mt-3 max-w-3xl leading-7 text-slate-600 dark:text-slate-300">
