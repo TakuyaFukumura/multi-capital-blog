@@ -31,12 +31,20 @@ export default function HumanCapitalInvestingArticle() {
 
                 <div className="space-y-8 text-base leading-8 text-gray-700 dark:text-slate-200">
                     <p>
-                        資産運用というと、株式や投資信託、不動産などを思い浮かべる人が多いかもしれません。
-                        けれど、働く人にとって大きな資産のひとつは、自分の知識や経験、健康、そして将来にわたって収入を得る力です。
-                        これを「人的資本」と呼びます。
+                        世界銀行は人的資本を、人生を通じて蓄積される知識・技能・健康などと説明しています
+                        <a
+                            href="https://humancapital.worldbank.org/en/about"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="ml-1 font-medium text-blue-700 underline dark:text-blue-300"
+                        >
+                            [1]
+                        </a>
+                        。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
+                        本記事では収入だけでなく、仕事を選ぶ自由や働き続ける力も含めて考えます。
                     </p>
                     <p>
-                        人的資本は、売買できる金融商品ではありません。将来の収入を正確に計算できるわけでもありません。
+                        人的資本は、売買できる金融商品ではなく、その価値を将来の収入として正確に計算できるものでもありません。
                         それでも「自分の力をどう育て、どんなリスクから守り、金融資産とどう組み合わせるか」と考えることは、
                         個人の資産形成を考えるうえで役に立ちます。
                     </p>
@@ -109,6 +117,27 @@ export default function HumanCapitalInvestingArticle() {
                             「今年伸ばす力を一つ決める」「試す機会を作る」「生活防衛の備えを確認する」など、
                             小さな行動に落とし込めば続けやすくなります。
                         </p>
+                    </section>
+
+                    <section aria-labelledby="references">
+                        <h2 id="references" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                            参考文献
+                        </h2>
+                        <ol className="list-decimal space-y-2 pl-6">
+                            <li>
+                                <a
+                                    href="https://humancapital.worldbank.org/en/about"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="font-medium text-blue-700 underline dark:text-blue-300"
+                                >
+                                    World Bank Human Capital Data Portal, “About”
+                                </a>
+                                <span className="ml-2 text-sm text-gray-600 dark:text-slate-300">
+                                    （参照日: 2026年12月10日）
+                                </span>
+                            </li>
+                        </ol>
                     </section>
 
                     <p className="border-l-4 border-blue-400 bg-blue-50 p-4 text-sm leading-7 text-gray-700 dark:border-blue-500 dark:bg-slate-800 dark:text-slate-300">
