@@ -142,21 +142,6 @@ export default function HumanCapitalInvestingArticle() {
                         </p>
                     </section>
 
-                    <section aria-labelledby="combine-assets">
-                        <h2 id="combine-assets" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
-                            金融資産との組み合わせを考える
-                        </h2>
-                        <p>
-                            給与が安定している人と、収入の変動が大きい人では、家計が受けるリスクが違います。
-                            仕事や業界に収入源が集中しているなら、金融資産まで同じ業界や値動きに偏らせない考え方があります。
-                            反対に、収入が不安定な時期には、投資に回す金額より、手元資金や生活の安全性を優先することも選択肢です。
-                        </p>
-                        <p className="mt-3">
-                            人的資本と金融資産を合わせて考える目的は、どちらか一方に正解を求めることではありません。
-                            収入の見通し、家族構成、働き方、使う予定のあるお金を踏まえて、家計全体の偏りを点検することです。
-                        </p>
-                    </section>
-
                     <section aria-labelledby="review-plan">
                         <h2 id="review-plan" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             年に一度、自分の資本を棚卸しする
