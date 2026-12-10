@@ -148,6 +148,16 @@ export default function HumanCapitalInvestingArticle() {
                                     肩書だけでなく、実際に求められる役割や労働条件も確かめましょう。
                                 </p>
                             </section>
+                            <section aria-labelledby="human-capital-risk-management">
+                                <h3 id="human-capital-risk-management" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    人的資本のリスク管理
+                                </h3>
+                                <p>
+                                    働いて得る収入が一つの勤務先や特定の技能に偏っていると、転職や業界の変化、病気やけがなどの影響を受けやすくなります。
+                                    生活費に余裕を持つ、健康を保つ、別の職場でも活かせる技能を身につけるといった備えは、
+                                    収入が途切れるリスクを和らげます。
+                                </p>
+                            </section>
                         </div>
                     </section>
 
@@ -164,17 +174,6 @@ export default function HumanCapitalInvestingArticle() {
                             お金や時間をかける前に、「何を変えたいのか」「学んだことをどこで試すのか」を言葉にしておくと、
                             学習が目的化しにくくなります。資格の取得や転職による収入増は保証されないため、
                             期待できる効果だけでなく、費用や時間、うまくいかなかった場合の負担も考えておきましょう。
-                        </p>
-                    </section>
-
-                    <section aria-labelledby="protect-human-capital">
-                        <h2 id="protect-human-capital" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
-                            育てるだけでなく、リスクから守る
-                        </h2>
-                        <p>
-                            収入が一つの勤務先や特定の技能に偏っていると、転職や業界の変化、病気やけがなどの影響を受けやすくなります。
-                            生活費の余裕を持つ、健康を保つ、別の職場でも活かせる技能を身につけるといった備えは、
-                            人的資本から得る収入が途切れるリスクを和らげます。
                         </p>
                     </section>
 
