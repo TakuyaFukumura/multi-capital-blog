@@ -33,7 +33,7 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(accumulationSection).getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
         expect(within(accumulationSection).getByText(/曖昧な要件や障害対応/)).toBeTruthy();
         const managementSection = screen.getByRole('region', {name: '人的資本の運用方法'});
-        expect(within(managementSection).getByRole('heading', {level: 3, name: '運用場所を選ぶ'})).toBeTruthy();
+        expect(within(managementSection).getByRole('heading', {level: 3, name: '人的資本を活かすポジションを選ぶ'})).toBeTruthy();
         expect(within(managementSection).getByText(/どの企業・職種・ポジションで活かすか/)).toBeTruthy();
         expect(within(managementSection).getByText(/専門医資格と診療経験を持つ医師/)).toBeTruthy();
         expect(within(managementSection).getByText(/これは仕事の価値の優劣ではなく/)).toBeTruthy();
