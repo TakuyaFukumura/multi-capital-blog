@@ -42,7 +42,7 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(managementSection).getByText(/ITエンジニアも、技術を深める開発職/)).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 3, name: '人的資本のリスク管理'})).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 4, name: '特定企業・技術への依存とスキルの陳腐化'})).toBeTruthy();
-        expect(within(managementSection).getByText(/経験の市場価値に影響することがあります/)).toBeTruthy();
+        expect(within(managementSection).getByText(/経験に対する労働市場での評価に影響することがあります/)).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 4, name: '健康・休業・職場環境への備え'})).toBeTruthy();
         expect(within(managementSection).getByText(/失業・休職・育児休業、人間関係や職場環境の悪化/)).toBeTruthy();
         expect(within(managementSection).getByText(/公的制度や勤務先の制度、相談先/)).toBeTruthy();
