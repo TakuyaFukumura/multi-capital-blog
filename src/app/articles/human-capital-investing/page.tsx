@@ -35,14 +35,23 @@ export default function HumanCapitalInvestingArticle() {
                             人的資本とはなにか？
                         </h2>
                         <p>
-                            世界銀行は人的資本を、人生を通じて蓄積される知識・技能・健康などと説明しています
+                            経済学の人的資本理論では、教育・職業訓練・健康などへの投資を通じて人に蓄積され、
+                            生産性や所得に影響する知識・技能・能力を「人的資本」と捉えます
                             <a
-                                href="https://humancapital.worldbank.org/en/about"
+                                href="https://www.jstor.org/stable/1818907"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="ml-1 font-medium text-blue-700 underline dark:text-blue-300"
                             >
                                 [1]
+                            </a>
+                            <a
+                                href="https://press.uchicago.edu/ucp/books/book/chicago/H/bo3684031.html"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="ml-1 font-medium text-blue-700 underline dark:text-blue-300"
+                            >
+                                [2]
                             </a>
                             。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
                             本記事では収入だけでなく、仕事を選ぶ自由や働き続ける力も含めて考えます。
@@ -130,17 +139,28 @@ export default function HumanCapitalInvestingArticle() {
                         </h2>
                         <ol className="list-decimal space-y-2 pl-6">
                             <li>
+                                Schultz, T. W. (1961).{" "}
                                 <a
-                                    href="https://humancapital.worldbank.org/en/about"
+                                    href="https://www.jstor.org/stable/1818907"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="font-medium text-blue-700 underline dark:text-blue-300"
                                 >
-                                    World Bank Human Capital Data Portal, “About”
+                                    “Investment in Human Capital”
                                 </a>
-                                <span className="ml-2 text-sm text-gray-600 dark:text-slate-300">
-                                    （参照日: 2026年12月10日）
-                                </span>
+                                . <em>The American Economic Review</em>, 51(1), 1–17.
+                            </li>
+                            <li>
+                                Becker, G. S. (1993).{" "}
+                                <a
+                                    href="https://press.uchicago.edu/ucp/books/book/chicago/H/bo3684031.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="font-medium text-blue-700 underline dark:text-blue-300"
+                                >
+                                    <em>Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education</em>
+                                </a>
+                                {" "}(3rd ed.). University of Chicago Press.
                             </li>
                         </ol>
                     </section>
