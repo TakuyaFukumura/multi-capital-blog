@@ -126,7 +126,7 @@ export default function HumanCapitalInvestingArticle() {
                         <div className="space-y-4">
                             <section aria-labelledby="human-capital-where-to-use">
                                 <h3 id="human-capital-where-to-use" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
-                                    人的資本を活かすポジションを選ぶ
+                                    人的資本を活かすポジションを選択
                                 </h3>
                                 <p>
                                     人的資本は、蓄積した知識・技能・能力をどの企業・職種・ポジションで活かすかによって、発揮のされ方が変わります。
