@@ -11,11 +11,11 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(screen.getByRole('heading', {level: 2, name: '人的資本とはなにか？'})).toBeTruthy();
         expect(screen.getByText(/教育・職業訓練・健康などへの投資を通じて人に蓄積され/)).toBeTruthy();
         expect(screen.getByRole('heading', {level: 3, name: '知識'})).toBeTruthy();
-        expect(screen.getByText(/業界や専門分野の仕組み/)).toBeTruthy();
+        expect(screen.getByText(/HTTPやネットワーク、データベース/)).toBeTruthy();
         expect(screen.getByRole('heading', {level: 3, name: '技能'})).toBeTruthy();
-        expect(screen.getByText(/文章作成、データ分析、プログラミング/)).toBeTruthy();
+        expect(screen.getByText(/コードの実装・レビュー、テスト作成/)).toBeTruthy();
         expect(screen.getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
-        expect(screen.getByText(/問題を見つけて解決する力、学び続ける力/)).toBeTruthy();
+        expect(screen.getByText(/曖昧な要求を整理して課題を分解し/)).toBeTruthy();
         expect(
             screen.getByRole('link', {name: '“Investment in Human Capital”'}).getAttribute('href')
         ).toBe('https://www.jstor.org/stable/1818907');

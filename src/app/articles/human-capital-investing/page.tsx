@@ -61,7 +61,7 @@ export default function HumanCapitalInvestingArticle() {
                                     知識
                                 </h3>
                                 <p>
-                                    業界や専門分野の仕組み、会計や法律の基礎など、物事を理解し判断するための情報や理解です。
+                                    HTTPやネットワーク、データベース、OS、セキュリティの原則、担当する業務領域の仕組みなど、設計や判断の土台となる理解です。
                                 </p>
                             </section>
                             <section aria-labelledby="human-capital-skills">
@@ -69,7 +69,7 @@ export default function HumanCapitalInvestingArticle() {
                                     技能
                                 </h3>
                                 <p>
-                                    文章作成、データ分析、プログラミング、プレゼンテーションなど、知識を具体的な作業に活かす技術です。
+                                    コードの実装・レビュー、テスト作成、ログ調査、障害の切り分けなど、知識を使って作業を完遂する技術です。
                                 </p>
                             </section>
                             <section aria-labelledby="human-capital-abilities">
@@ -77,8 +77,8 @@ export default function HumanCapitalInvestingArticle() {
                                     能力
                                 </h3>
                                 <p>
-                                    問題を見つけて解決する力、学び続ける力、周囲と協力して成果を出す力など、
-                                    知識や技能を状況に応じて組み合わせて発揮する力です。
+                                    曖昧な要求を整理して課題を分解し、品質・納期・保守性のバランスを判断する力や、
+                                    関係者と協働して解決策を形にする力です。
                                 </p>
                             </section>
                         </div>
