@@ -41,8 +41,14 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(managementSection).getByRole('heading', {level: 3, name: '自分の希望する働き方と照らす'})).toBeTruthy();
         expect(within(managementSection).getByText(/ITエンジニアも、技術を深める開発職/)).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 3, name: '人的資本のリスク管理'})).toBeTruthy();
-        expect(within(managementSection).getByText(/働いて得る収入が一つの勤務先や特定の技能に偏っていると/)).toBeTruthy();
-        expect(within(managementSection).getByText(/生活費に余裕を持つ、健康を保つ/)).toBeTruthy();
+        expect(within(managementSection).getByRole('heading', {level: 4, name: '特定企業・技術への依存とスキルの陳腐化'})).toBeTruthy();
+        expect(within(managementSection).getByText(/経験の市場価値に影響することがあります/)).toBeTruthy();
+        expect(within(managementSection).getByRole('heading', {level: 4, name: '健康・休業・職場環境への備え'})).toBeTruthy();
+        expect(within(managementSection).getByText(/失業・休職・育児休業、人間関係や職場環境の悪化/)).toBeTruthy();
+        expect(within(managementSection).getByText(/公的制度や勤務先の制度、相談先/)).toBeTruthy();
+        expect(within(managementSection).getByRole('heading', {level: 4, name: '収入源の分散と余力の確保'})).toBeTruthy();
+        expect(within(managementSection).getByText(/収入源の分散や経済的自立を支える場合があります/)).toBeTruthy();
+        expect(within(managementSection).getByText(/生活費の余裕と休息や学び直しに使う時間/)).toBeTruthy();
         const reviewSection = screen.getByRole('region', {name: '年に一度、自分の資本を棚卸しする'});
         expect(within(reviewSection).getByRole('heading', {level: 3, name: '投資のリバランスにならって注力先を見直す'})).toBeTruthy();
         expect(within(reviewSection).getByText(/限られた時間や労力をどこに使うか/)).toBeTruthy();

@@ -152,11 +152,40 @@ export default function HumanCapitalInvestingArticle() {
                                 <h3 id="human-capital-risk-management" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     人的資本のリスク管理
                                 </h3>
-                                <p>
-                                    働いて得る収入が一つの勤務先や特定の技能に偏っていると、転職や業界の変化、病気やけがなどの影響を受けやすくなります。
-                                    生活費に余裕を持つ、健康を保つ、別の職場でも活かせる技能を身につけるといった備えは、
-                                    収入が途切れるリスクを和らげます。
-                                </p>
+                                <div className="space-y-4">
+                                    <section aria-labelledby="human-capital-obsolescence">
+                                        <h4 id="human-capital-obsolescence" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                            特定企業・技術への依存とスキルの陳腐化
+                                        </h4>
+                                        <p>
+                                            特定の企業や技術への依存が大きいと、業績悪化や技術の変化によって働く機会が狭まり、
+                                            経験の市場価値に影響することがあります。基礎知識や他の職場でも活かせる技能を継続的に学び、
+                                            自分の経験がどのような仕事で求められているかを見直しましょう。
+                                        </p>
+                                    </section>
+                                    <section aria-labelledby="human-capital-work-interruption">
+                                        <h4 id="human-capital-work-interruption" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                            健康・休業・職場環境への備え
+                                        </h4>
+                                        <p>
+                                            病気やけがに加え、失業・休職・育児休業、人間関係や職場環境の悪化も、
+                                            働く力や持っている力を発揮できる機会に影響します。
+                                            利用できる公的制度や勤務先の制度、相談先を前もって確認し、
+                                            無理を続けずに休息や環境の見直しを選べるようにしておきましょう。
+                                        </p>
+                                    </section>
+                                    <section aria-labelledby="human-capital-income-buffer">
+                                        <h4 id="human-capital-income-buffer" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                            収入源の分散と余力の確保
+                                        </h4>
+                                        <p>
+                                            他の職場でも活かせる技能や経験を持つことは、働く場の選択肢を広げ、
+                                            収入源の分散や経済的自立を支える場合があります。
+                                            ただし、副業などを無理に増やすのではなく、生活費の余裕と休息や学び直しに使う時間も確保し、
+                                            健康や生活を損なわない範囲で選択肢を整えましょう。
+                                        </p>
+                                    </section>
+                                </div>
                             </section>
                         </div>
                     </section>
