@@ -30,27 +30,32 @@ export default function HumanCapitalInvestingArticle() {
                 </header>
 
                 <div className="space-y-8 text-base leading-8 text-gray-700 dark:text-slate-200">
-                    <p>
-                        世界銀行は人的資本を、人生を通じて蓄積される知識・技能・健康などと説明しています
-                        <a
-                            href="https://humancapital.worldbank.org/en/about"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="ml-1 font-medium text-blue-700 underline dark:text-blue-300"
-                        >
-                            [1]
-                        </a>
-                        。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
-                        本記事では収入だけでなく、仕事を選ぶ自由や働き続ける力も含めて考えます。
-                    </p>
-                    <p>
-                        人的資本は、売買できる金融商品ではなく、その価値を将来の収入として正確に計算できるものでもありません。
-                        それでも「自分の力をどう育て、どんなリスクから守り、金融資産とどう組み合わせるか」と考えることは、
-                        個人の資産形成を考えるうえで役に立ちます。
-                    </p>
-
                     <section aria-labelledby="what-is-human-capital">
                         <h2 id="what-is-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                            人的資本とはなにか？
+                        </h2>
+                        <p>
+                            世界銀行は人的資本を、人生を通じて蓄積される知識・技能・健康などと説明しています
+                            <a
+                                href="https://humancapital.worldbank.org/en/about"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="ml-1 font-medium text-blue-700 underline dark:text-blue-300"
+                            >
+                                [1]
+                            </a>
+                            。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
+                            本記事では収入だけでなく、仕事を選ぶ自由や働き続ける力も含めて考えます。
+                        </p>
+                        <p className="mt-3">
+                            人的資本は、売買できる金融商品ではなく、その価値を将来の収入として正確に計算できるものでもありません。
+                            それでも「自分の力をどう育て、どんなリスクから守り、金融資産とどう組み合わせるか」と考えることは、
+                            個人の資産形成を考えるうえで役に立ちます。
+                        </p>
+                    </section>
+
+                    <section aria-labelledby="human-capital-foundation">
+                        <h2 id="human-capital-foundation" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             人的資本は「稼ぐ力」の土台
                         </h2>
                         <p>

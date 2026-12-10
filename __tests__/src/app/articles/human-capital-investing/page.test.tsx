@@ -8,6 +8,7 @@ describe('HumanCapitalInvestingArticle', () => {
 
         expect(metadata.title).toBe('人的資本の運用について（個人版）');
         expect(screen.getByRole('heading', {level: 1, name: '人的資本の運用について（個人版）'})).toBeTruthy();
+        expect(screen.getByRole('heading', {level: 2, name: '人的資本とはなにか？'})).toBeTruthy();
         expect(screen.getByText(/人生を通じて蓄積される知識・技能・健康/)).toBeTruthy();
         expect(
             screen.getByRole('link', {name: 'World Bank Human Capital Data Portal, “About”'}).getAttribute('href')
