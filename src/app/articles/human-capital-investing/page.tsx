@@ -123,15 +123,37 @@ export default function HumanCapitalInvestingArticle() {
                         <h2 id="human-capital-management" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本の運用方法
                         </h2>
-                        <p>
-                            運用では、持っている知識・技能・能力を棚卸しし、どの役割や働き方で活かすかを考えます。
-                            たとえばITエンジニアが専門技術を深めるか、設計やチーム連携など守備範囲を広げるかは、
-                            目指すキャリアや仕事の環境によって変わります。
-                        </p>
-                        <p className="mt-3">
-                            選んだ方向に向けて学習や実務の機会を選び、得られた成果・負担・健康への影響を振り返って次の判断につなげます。
-                            資格取得や学習時間そのものを目標にせず、力を活かす場面と生活とのバランスを見ながら続けることが大切です。
-                        </p>
+                        <div className="space-y-4">
+                            <section aria-labelledby="human-capital-where-to-use">
+                                <h3 id="human-capital-where-to-use" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    知識・技能を活かす場所を選ぶ
+                                </h3>
+                                <p>
+                                    人的資本は、蓄積した知識・技能・能力をどの企業・職種・ポジションで活かすかによって、発揮のされ方が変わります。
+                                    保有する専門性が高くても、それを使う役割でなければ十分に活かせないことがあります。
+                                </p>
+                            </section>
+                            <section aria-labelledby="human-capital-role-fit">
+                                <h3 id="human-capital-role-fit" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    専門性とポジションを合わせる
+                                </h3>
+                                <p>
+                                    たとえば専門医資格と診療経験を持つ医師は、病院の診療職では専門性を直接活かす場面が多い一方、
+                                    スーパーのレジ業務では医療の専門性を使う機会は限られます。これは仕事の価値の優劣ではなく、
+                                    保有する専門性と役割との適合の違いです。
+                                </p>
+                            </section>
+                            <section aria-labelledby="human-capital-career-fit">
+                                <h3 id="human-capital-career-fit" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    自分の希望する働き方と照らす
+                                </h3>
+                                <p>
+                                    ITエンジニアも、技術を深める開発職、設計を担うポジション、業務知識を活かせる企業など、
+                                    自分の強みと目指す働き方の両方に合う場を選ぶことが運用の一部です。
+                                    肩書だけでなく、実際に求められる役割や労働条件も確かめましょう。
+                                </p>
+                            </section>
+                        </div>
                     </section>
 
                     <section aria-labelledby="grow-human-capital">
