@@ -27,6 +27,8 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(screen.getByRole('heading', {level: 2, name: '人的資本の蓄積方法'})).toBeTruthy();
         expect(screen.getByText(/学習で得た知識を実務で試し、経験を振り返る/)).toBeTruthy();
         expect(screen.getByRole('heading', {name: '人的資本は「稼ぐ力」の土台'})).toBeTruthy();
+        expect(screen.getByRole('heading', {level: 2, name: '人的資本の運用方法'})).toBeTruthy();
+        expect(screen.getByText(/持っている知識・技能・能力を棚卸しし/)).toBeTruthy();
         expect(screen.getByText(/一般的な考え方を紹介するもので/)).toBeTruthy();
         expect(screen.getByRole('link', {name: '← トップへ戻る'}).getAttribute('href')).toBe('/');
     });

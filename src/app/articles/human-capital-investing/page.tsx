@@ -110,6 +110,21 @@ export default function HumanCapitalInvestingArticle() {
                         </p>
                     </section>
 
+                    <section aria-labelledby="human-capital-management">
+                        <h2 id="human-capital-management" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
+                            人的資本の運用方法
+                        </h2>
+                        <p>
+                            運用では、持っている知識・技能・能力を棚卸しし、どの役割や働き方で活かすかを考えます。
+                            たとえばITエンジニアが専門技術を深めるか、設計やチーム連携など守備範囲を広げるかは、
+                            目指すキャリアや仕事の環境によって変わります。
+                        </p>
+                        <p className="mt-3">
+                            選んだ方向に向けて学習や実務の機会を選び、得られた成果・負担・健康への影響を振り返って次の判断につなげます。
+                            資格取得や学習時間そのものを目標にせず、力を活かす場面と生活とのバランスを見ながら続けることが大切です。
+                        </p>
+                    </section>
+
                     <section aria-labelledby="grow-human-capital">
                         <h2 id="grow-human-capital" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             学びを小さく試して、力に変える
