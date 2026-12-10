@@ -154,7 +154,7 @@ export default function HumanCapitalInvestingArticle() {
                                 </h3>
                                 <div className="space-y-4">
                                     <section aria-labelledby="human-capital-obsolescence">
-                                        <h4 id="human-capital-obsolescence" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                        <h4 id="human-capital-obsolescence" className="mb-2 border-l-2 border-blue-300 pl-3 text-base font-semibold text-blue-800 dark:border-blue-500 dark:text-blue-300">
                                             特定企業・技術への依存とスキルの陳腐化
                                         </h4>
                                         <p>
@@ -164,7 +164,7 @@ export default function HumanCapitalInvestingArticle() {
                                         </p>
                                     </section>
                                     <section aria-labelledby="human-capital-work-interruption">
-                                        <h4 id="human-capital-work-interruption" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                        <h4 id="human-capital-work-interruption" className="mb-2 border-l-2 border-blue-300 pl-3 text-base font-semibold text-blue-800 dark:border-blue-500 dark:text-blue-300">
                                             健康・休業・職場環境への備え
                                         </h4>
                                         <p>
@@ -175,7 +175,7 @@ export default function HumanCapitalInvestingArticle() {
                                         </p>
                                     </section>
                                     <section aria-labelledby="human-capital-income-buffer">
-                                        <h4 id="human-capital-income-buffer" className="text-base font-semibold text-gray-900 dark:text-slate-100">
+                                        <h4 id="human-capital-income-buffer" className="mb-2 border-l-2 border-blue-300 pl-3 text-base font-semibold text-blue-800 dark:border-blue-500 dark:text-blue-300">
                                             収入源の分散と余力の確保
                                         </h4>
                                         <p>
