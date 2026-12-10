@@ -9,27 +9,27 @@ export const metadata: Metadata = {
 export default function HumanCapitalInvestingArticle() {
     return (
         <main className="mx-auto max-w-3xl px-5 py-12 sm:px-8">
-            <article className="rounded-2xl bg-white p-6 shadow-lg sm:p-10">
+            <article className="rounded-2xl bg-white p-6 shadow-lg dark:bg-slate-900 sm:p-10">
                 <Link
                     href="/"
-                    className="text-sm font-medium text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900"
+                    className="text-sm font-medium text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900 dark:text-blue-300 dark:hover:text-blue-100"
                 >
                     ← トップへ戻る
                 </Link>
 
-                <header className="mb-10 mt-8 border-b border-gray-200 pb-8">
-                    <p className="mb-3 text-sm font-semibold tracking-wide text-blue-700">
+                <header className="mb-10 mt-8 border-b border-gray-200 pb-8 dark:border-slate-700">
+                    <p className="mb-3 text-sm font-semibold tracking-wide text-blue-700 dark:text-blue-300">
                         個人の資産形成
                     </p>
-                    <h1 className="mb-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+                    <h1 className="mb-4 text-3xl font-bold leading-tight text-gray-900 dark:text-slate-100 sm:text-4xl">
                         人的資本をどう運用する？
                     </h1>
-                    <p className="text-lg leading-8 text-gray-600">
+                    <p className="text-lg leading-8 text-gray-600 dark:text-slate-300">
                         自分の「稼ぐ力」を育て、守り、金融資産と組み合わせる
                     </p>
                 </header>
 
-                <div className="space-y-8 text-base leading-8 text-gray-700">
+                <div className="space-y-8 text-base leading-8 text-gray-700 dark:text-slate-200">
                     <p>
                         資産運用というと、株式や投資信託、不動産などを思い浮かべる人が多いかもしれません。
                         けれど、働く人にとって大きな資産のひとつは、自分の知識や経験、健康、そして将来にわたって収入を得る力です。
@@ -42,7 +42,7 @@ export default function HumanCapitalInvestingArticle() {
                     </p>
 
                     <section aria-labelledby="what-is-human-capital">
-                        <h2 id="what-is-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                        <h2 id="what-is-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             人的資本は「稼ぐ力」の土台
                         </h2>
                         <p>
@@ -53,7 +53,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="grow-human-capital">
-                        <h2 id="grow-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                        <h2 id="grow-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             学びを小さく試して、力に変える
                         </h2>
                         <p>
@@ -69,7 +69,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="protect-human-capital">
-                        <h2 id="protect-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                        <h2 id="protect-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             育てるだけでなく、リスクから守る
                         </h2>
                         <p>
@@ -85,7 +85,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="combine-assets">
-                        <h2 id="combine-assets" className="mb-3 text-2xl font-bold text-gray-900">
+                        <h2 id="combine-assets" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             金融資産との組み合わせを考える
                         </h2>
                         <p>
@@ -100,7 +100,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="review-plan">
-                        <h2 id="review-plan" className="mb-3 text-2xl font-bold text-gray-900">
+                        <h2 id="review-plan" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
                             年に一度、自分の資本を棚卸しする
                         </h2>
                         <p>
@@ -111,7 +111,7 @@ export default function HumanCapitalInvestingArticle() {
                         </p>
                     </section>
 
-                    <p className="border-l-4 border-blue-400 bg-blue-50 p-4 text-sm leading-7 text-gray-700">
+                    <p className="border-l-4 border-blue-400 bg-blue-50 p-4 text-sm leading-7 text-gray-700 dark:border-blue-500 dark:bg-slate-800 dark:text-slate-300">
                         この記事は個人の資産形成についての一般的な考え方を紹介するもので、特定の金融商品や保険を勧めるものではありません。
                         学習や投資の効果、将来の収入を保証するものでもありません。個別の判断は、ご自身の状況や必要に応じて専門家に相談のうえ行ってください。
                     </p>
