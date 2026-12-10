@@ -31,7 +31,7 @@ export default function HumanCapitalInvestingArticle() {
 
                 <div className="space-y-8 text-base leading-8 text-gray-700 dark:text-slate-200">
                     <section aria-labelledby="what-is-human-capital">
-                        <h2 id="what-is-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="what-is-human-capital" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本とはなにか？
                         </h2>
                         <p>
@@ -57,7 +57,7 @@ export default function HumanCapitalInvestingArticle() {
                         </p>
                         <div className="mt-6 space-y-4">
                             <section aria-labelledby="human-capital-knowledge">
-                                <h3 id="human-capital-knowledge" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                <h3 id="human-capital-knowledge" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     知識
                                 </h3>
                                 <p>
@@ -65,7 +65,7 @@ export default function HumanCapitalInvestingArticle() {
                                 </p>
                             </section>
                             <section aria-labelledby="human-capital-skills">
-                                <h3 id="human-capital-skills" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                <h3 id="human-capital-skills" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     技能
                                 </h3>
                                 <p>
@@ -73,7 +73,7 @@ export default function HumanCapitalInvestingArticle() {
                                 </p>
                             </section>
                             <section aria-labelledby="human-capital-abilities">
-                                <h3 id="human-capital-abilities" className="mb-2 text-xl font-bold text-gray-900 dark:text-slate-100">
+                                <h3 id="human-capital-abilities" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     能力
                                 </h3>
                                 <p>
@@ -85,7 +85,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="human-capital-foundation">
-                        <h2 id="human-capital-foundation" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="human-capital-foundation" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本は「稼ぐ力」の土台
                         </h2>
                         <p>
@@ -96,7 +96,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="grow-human-capital">
-                        <h2 id="grow-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="grow-human-capital" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             学びを小さく試して、力に変える
                         </h2>
                         <p>
@@ -112,7 +112,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="protect-human-capital">
-                        <h2 id="protect-human-capital" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="protect-human-capital" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             育てるだけでなく、リスクから守る
                         </h2>
                         <p>
@@ -128,7 +128,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="combine-assets">
-                        <h2 id="combine-assets" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="combine-assets" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             金融資産との組み合わせを考える
                         </h2>
                         <p>
@@ -143,7 +143,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="review-plan">
-                        <h2 id="review-plan" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="review-plan" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             年に一度、自分の資本を棚卸しする
                         </h2>
                         <p>
@@ -155,7 +155,7 @@ export default function HumanCapitalInvestingArticle() {
                     </section>
 
                     <section aria-labelledby="references">
-                        <h2 id="references" className="mb-3 text-2xl font-bold text-gray-900 dark:text-slate-100">
+                        <h2 id="references" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             参考文献
                         </h2>
                         <ol className="list-decimal space-y-2 pl-6">
