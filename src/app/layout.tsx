@@ -9,7 +9,7 @@ export const metadata: Metadata = {
         default: "multi-capital-blog",
         template: "%s | multi-capital-blog",
     },
-    description: "個人の資産形成や人的資本について考えるブログです。",
+    description: "経済資本・人的資本・社会関係資本など、人生を支える複数の資本を多角的に考察するブログです。",
 };
 
 export default function RootLayout({
