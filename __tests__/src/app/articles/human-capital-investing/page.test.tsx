@@ -41,8 +41,7 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(managementSection).getByText(/どの企業・職種・ポジションで活かすか/)).toBeTruthy();
         expect(within(managementSection).getByText(/専門医資格と診療経験を持つ医師/)).toBeTruthy();
         expect(within(managementSection).getByText(/これは仕事の価値の優劣ではなく/)).toBeTruthy();
-        expect(within(managementSection).getByRole('heading', {level: 3, name: '自分の希望する働き方と照らす'})).toBeTruthy();
-        expect(within(managementSection).getByText(/ITエンジニアも、技術を深める開発職/)).toBeTruthy();
+        expect(within(managementSection).queryByRole('heading', {level: 3, name: '自分の希望する働き方と照らす'})).toBeNull();
         expect(within(managementSection).getByRole('heading', {level: 3, name: '人的資本のリスク管理'})).toBeTruthy();
         expect(within(managementSection).getByRole('heading', {level: 4, name: '特定企業・技術への依存とスキルの陳腐化'})).toBeTruthy();
         expect(within(managementSection).getByText(/経験に対する労働市場での評価に影響することがあります/)).toBeTruthy();

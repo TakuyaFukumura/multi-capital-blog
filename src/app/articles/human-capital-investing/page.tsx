@@ -153,16 +153,6 @@ export default function HumanCapitalInvestingArticle() {
                                     保有する専門性と役割との適合の違いです。
                                 </p>
                             </section>
-                            <section aria-labelledby="human-capital-career-fit">
-                                <h3 id="human-capital-career-fit" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
-                                    自分の希望する働き方と照らす
-                                </h3>
-                                <p>
-                                    ITエンジニアも、技術を深める開発職、設計を担うポジション、業務知識を活かせる企業など、
-                                    自分の強みと目指す働き方の両方に合う場を選ぶことが運用の一部です。
-                                    肩書だけでなく、実際に求められる役割や労働条件も確かめましょう。
-                                </p>
-                            </section>
                             <section aria-labelledby="human-capital-risk-management">
                                 <h3 id="human-capital-risk-management" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
                                     人的資本のリスク管理
