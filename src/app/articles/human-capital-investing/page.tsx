@@ -88,15 +88,35 @@ export default function HumanCapitalInvestingArticle() {
                         <h2 id="human-capital-accumulation" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本の蓄積方法
                         </h2>
-                        <p>
-                            人的資本は、学習で得た知識を実務で試し、経験を振り返ることを繰り返す中で蓄積されます。
-                            ITエンジニアなら、新しい技術を小さな開発や業務改善で使い、コードレビューや障害対応から学ぶことが、
-                            技能や問題解決力につながります。
-                        </p>
-                        <p className="mt-3">
-                            同僚との協働や異なる役割への挑戦は、要件整理や合意形成など、知識や技能を状況に応じて活用する力を伸ばします。
-                            健康を保ち、学びと実践を続けられる環境を整えることも大切です。
-                        </p>
+                        <div className="space-y-4">
+                            <section aria-labelledby="accumulate-knowledge">
+                                <h3 id="accumulate-knowledge" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    知識
+                                </h3>
+                                <p>
+                                    技術書や公式ドキュメント、研修などで体系的に学び、仕組みや設計の理由を自分の言葉で整理します。
+                                    担当する業務の用語やルールを調べることも、知識を広げる方法です。
+                                </p>
+                            </section>
+                            <section aria-labelledby="accumulate-skills">
+                                <h3 id="accumulate-skills" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    技能
+                                </h3>
+                                <p>
+                                    学んだ知識を小さな実装や業務改善で使い、テストやコードレビューのフィードバックを受けて改善します。
+                                    実務や個人プロジェクトで試行を重ね、再現性のある技術として身につけます。
+                                </p>
+                            </section>
+                            <section aria-labelledby="accumulate-abilities">
+                                <h3 id="accumulate-abilities" className="mb-2 border-b border-blue-200 pb-2 text-lg font-semibold text-blue-800 dark:border-slate-700 dark:text-blue-300">
+                                    能力
+                                </h3>
+                                <p>
+                                    曖昧な要件や障害対応など正解が一つではない課題に取り組み、情報を整理して優先順位を決め、
+                                    周囲と解決策を進めます。判断の理由や結果を振り返り、次に活かせる経験として蓄積します。
+                                </p>
+                            </section>
+                        </div>
                     </section>
 
                     <section aria-labelledby="human-capital-foundation">

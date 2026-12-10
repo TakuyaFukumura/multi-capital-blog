@@ -1,5 +1,5 @@
 import {describe, expect, it} from '@jest/globals';
-import {render, screen} from '@testing-library/react';
+import {render, screen, within} from '@testing-library/react';
 import HumanCapitalInvestingArticle, {metadata} from '../../../../../src/app/articles/human-capital-investing/page';
 
 describe('HumanCapitalInvestingArticle', () => {
@@ -10,12 +10,13 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(screen.getByRole('heading', {level: 1, name: '人的資本の運用について（個人版）'})).toBeTruthy();
         expect(screen.getByRole('heading', {level: 2, name: '人的資本とはなにか？'})).toBeTruthy();
         expect(screen.getByText(/教育・職業訓練・健康などへの投資を通じて人に蓄積され/)).toBeTruthy();
-        expect(screen.getByRole('heading', {level: 3, name: '知識'})).toBeTruthy();
-        expect(screen.getByText(/HTTPやネットワーク、データベース/)).toBeTruthy();
-        expect(screen.getByRole('heading', {level: 3, name: '技能'})).toBeTruthy();
-        expect(screen.getByText(/コードの実装・レビュー、テスト作成/)).toBeTruthy();
-        expect(screen.getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
-        expect(screen.getByText(/曖昧な要求を整理して課題を分解し/)).toBeTruthy();
+        const definitionSection = screen.getByRole('region', {name: '人的資本とはなにか？'});
+        expect(within(definitionSection).getByRole('heading', {level: 3, name: '知識'})).toBeTruthy();
+        expect(within(definitionSection).getByText(/HTTPやネットワーク、データベース/)).toBeTruthy();
+        expect(within(definitionSection).getByRole('heading', {level: 3, name: '技能'})).toBeTruthy();
+        expect(within(definitionSection).getByText(/コードの実装・レビュー、テスト作成/)).toBeTruthy();
+        expect(within(definitionSection).getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
+        expect(within(definitionSection).getByText(/曖昧な要求を整理して課題を分解し/)).toBeTruthy();
         expect(
             screen.getByRole('link', {name: '“Investment in Human Capital”'}).getAttribute('href')
         ).toBe('https://www.jstor.org/stable/1818907');
@@ -24,8 +25,13 @@ describe('HumanCapitalInvestingArticle', () => {
                 name: 'Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education',
             }).getAttribute('href')
         ).toBe('https://press.uchicago.edu/ucp/books/book/chicago/H/bo3684031.html');
-        expect(screen.getByRole('heading', {level: 2, name: '人的資本の蓄積方法'})).toBeTruthy();
-        expect(screen.getByText(/学習で得た知識を実務で試し、経験を振り返る/)).toBeTruthy();
+        const accumulationSection = screen.getByRole('region', {name: '人的資本の蓄積方法'});
+        expect(within(accumulationSection).getByRole('heading', {level: 3, name: '知識'})).toBeTruthy();
+        expect(within(accumulationSection).getByText(/技術書や公式ドキュメント、研修/)).toBeTruthy();
+        expect(within(accumulationSection).getByRole('heading', {level: 3, name: '技能'})).toBeTruthy();
+        expect(within(accumulationSection).getByText(/テストやコードレビューのフィードバック/)).toBeTruthy();
+        expect(within(accumulationSection).getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
+        expect(within(accumulationSection).getByText(/曖昧な要件や障害対応/)).toBeTruthy();
         expect(screen.getByRole('heading', {name: '人的資本は「稼ぐ力」の土台'})).toBeTruthy();
         expect(screen.getByRole('heading', {level: 2, name: '人的資本の運用方法'})).toBeTruthy();
         expect(screen.getByText(/持っている知識・技能・能力を棚卸しし/)).toBeTruthy();
