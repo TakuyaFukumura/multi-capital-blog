@@ -1,0 +1,122 @@
+import type {Metadata} from "next";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+    title: "人的資本をどう運用する？",
+    description: "自分の稼ぐ力を育て、守り、金融資産と組み合わせる考え方を解説します。",
+};
+
+export default function HumanCapitalInvestingArticle() {
+    return (
+        <main className="mx-auto max-w-3xl px-5 py-12 sm:px-8">
+            <article className="rounded-2xl bg-white p-6 shadow-lg sm:p-10">
+                <Link
+                    href="/"
+                    className="text-sm font-medium text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900"
+                >
+                    ← トップへ戻る
+                </Link>
+
+                <header className="mb-10 mt-8 border-b border-gray-200 pb-8">
+                    <p className="mb-3 text-sm font-semibold tracking-wide text-blue-700">
+                        個人の資産形成
+                    </p>
+                    <h1 className="mb-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+                        人的資本をどう運用する？
+                    </h1>
+                    <p className="text-lg leading-8 text-gray-600">
+                        自分の「稼ぐ力」を育て、守り、金融資産と組み合わせる
+                    </p>
+                </header>
+
+                <div className="space-y-8 text-base leading-8 text-gray-700">
+                    <p>
+                        資産運用というと、株式や投資信託、不動産などを思い浮かべる人が多いかもしれません。
+                        けれど、働く人にとって大きな資産のひとつは、自分の知識や経験、健康、そして将来にわたって収入を得る力です。
+                        これを「人的資本」と呼びます。
+                    </p>
+                    <p>
+                        人的資本は、売買できる金融商品ではありません。将来の収入を正確に計算できるわけでもありません。
+                        それでも「自分の力をどう育て、どんなリスクから守り、金融資産とどう組み合わせるか」と考えることは、
+                        個人の資産形成を考えるうえで役に立ちます。
+                    </p>
+
+                    <section aria-labelledby="what-is-human-capital">
+                        <h2 id="what-is-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                            人的資本は「稼ぐ力」の土台
+                        </h2>
+                        <p>
+                            仕事の専門性、経験、学び続ける力、周囲と協力する力、健康状態などは、働き方や収入の選択肢に影響します。
+                            ただし、年収だけで人的資本の価値が決まるわけではありません。仕事を選べる自由、働き続けられる健康、
+                            生活に合わせて働き方を変えられる柔軟さも大切な要素です。
+                        </p>
+                    </section>
+
+                    <section aria-labelledby="grow-human-capital">
+                        <h2 id="grow-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                            学びを小さく試して、力に変える
+                        </h2>
+                        <p>
+                            人的資本への投資は、高額な資格や講座を申し込むことだけではありません。
+                            まずは今の仕事や将来やりたい仕事で必要な力を調べ、短い学習や小さな実践から始める方法があります。
+                            学んだ内容を仕事で使う、成果を振り返る、次に必要な力を見直す。この循環が、知識を実際に活かせる経験へとつなげます。
+                        </p>
+                        <p className="mt-3">
+                            お金や時間をかける前に、「何を変えたいのか」「学んだことをどこで試すのか」を言葉にしておくと、
+                            学習が目的化しにくくなります。資格の取得や転職による収入増は保証されないため、
+                            期待できる効果だけでなく、費用や時間、うまくいかなかった場合の負担も考えておきましょう。
+                        </p>
+                    </section>
+
+                    <section aria-labelledby="protect-human-capital">
+                        <h2 id="protect-human-capital" className="mb-3 text-2xl font-bold text-gray-900">
+                            育てるだけでなく、リスクから守る
+                        </h2>
+                        <p>
+                            収入が一つの勤務先や特定の技能に偏っていると、転職や業界の変化、病気やけがなどの影響を受けやすくなります。
+                            生活費の余裕を持つ、健康を保つ、別の職場でも活かせる技能を身につけるといった備えは、
+                            人的資本から得る収入が途切れるリスクを和らげます。
+                        </p>
+                        <p className="mt-3">
+                            扶養する家族がいる場合は、公的保障や勤務先の制度を確認したうえで、必要な保障を考えることも大切です。
+                            保険は安心のための手段ですが、保障内容や保険料は商品ごとに異なります。
+                            自分の状況に照らし、必要性を確かめて選びましょう。
+                        </p>
+                    </section>
+
+                    <section aria-labelledby="combine-assets">
+                        <h2 id="combine-assets" className="mb-3 text-2xl font-bold text-gray-900">
+                            金融資産との組み合わせを考える
+                        </h2>
+                        <p>
+                            給与が安定している人と、収入の変動が大きい人では、家計が受けるリスクが違います。
+                            仕事や業界に収入源が集中しているなら、金融資産まで同じ業界や値動きに偏らせない考え方があります。
+                            反対に、収入が不安定な時期には、投資に回す金額より、手元資金や生活の安全性を優先することも選択肢です。
+                        </p>
+                        <p className="mt-3">
+                            人的資本と金融資産を合わせて考える目的は、どちらか一方に正解を求めることではありません。
+                            収入の見通し、家族構成、働き方、使う予定のあるお金を踏まえて、家計全体の偏りを点検することです。
+                        </p>
+                    </section>
+
+                    <section aria-labelledby="review-plan">
+                        <h2 id="review-plan" className="mb-3 text-2xl font-bold text-gray-900">
+                            年に一度、自分の資本を棚卸しする
+                        </h2>
+                        <p>
+                            人的資本は一度身につけたら固定されるものではありません。仕事や生活の変化に合わせて、
+                            得意なこと、学びたいこと、収入が途切れた場合の備えを定期的に振り返ってみましょう。
+                            「今年伸ばす力を一つ決める」「試す機会を作る」「生活防衛の備えを確認する」など、
+                            小さな行動に落とし込めば続けやすくなります。
+                        </p>
+                    </section>
+
+                    <p className="border-l-4 border-blue-400 bg-blue-50 p-4 text-sm leading-7 text-gray-700">
+                        この記事は個人の資産形成についての一般的な考え方を紹介するもので、特定の金融商品や保険を勧めるものではありません。
+                        学習や投資の効果、将来の収入を保証するものでもありません。個別の判断は、ご自身の状況や必要に応じて専門家に相談のうえ行ってください。
+                    </p>
+                </div>
+            </article>
+        </main>
+    );
+}

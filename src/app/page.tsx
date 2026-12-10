@@ -1,109 +1,55 @@
-'use client';
-
-import {useCallback, useEffect, useRef, useState} from 'react';
-import {isErrorResponse, isMessageResponse} from '../types/api';
+import Link from 'next/link';
 
 export default function Home() {
-    const [message, setMessage] = useState<string | null>(null);
-    const [loading, setLoading] = useState<boolean>(true);
-    const [error, setError] = useState<string | null>(null);
-    const requestController = useRef<AbortController | null>(null);
-
-    const fetchMessage = useCallback(async () => {
-        requestController.current?.abort();
-        const controller = new AbortController();
-        requestController.current = controller;
-        setLoading(true);
-        setError(null);
-
-        try {
-            const response = await fetch('/api/message', {signal: controller.signal});
-            const data: unknown = await response.json();
-
-            if (!response.ok) {
-                throw new Error(
-                    isErrorResponse(data) ? data.error : 'メッセージの取得に失敗しました'
-                );
-            }
-
-            if (!isMessageResponse(data)) {
-                throw new Error('APIレスポンスの形式が不正です');
-            }
-
-            setMessage(data.message);
-        } catch (err) {
-            if (err instanceof Error && err.name === 'AbortError') {
-                return;
-            }
-            setError(err instanceof Error ? err.message : '予期しないエラーが発生しました');
-        } finally {
-            if (!controller.signal.aborted) {
-                setLoading(false);
-            }
-        }
-    }, []);
-
-    useEffect(() => {
-        // 初回表示時にAPIを取得し、取得完了後に表示状態を更新する。
-        // eslint-disable-next-line react-hooks/set-state-in-effect
-        void fetchMessage();
-        return () => {
-            requestController.current?.abort();
-        };
-    }, [fetchMessage]);
-
-    let content;
-    if (loading) {
-        content = (
-            <div className="flex items-center justify-center">
-                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
-                <span className="ml-2 text-gray-600 dark:text-gray-400">読み込み中...</span>
-            </div>
-        );
-    } else if (error) {
-        content = (
-            <div className="text-red-600 dark:text-red-400 p-4 bg-red-50 dark:bg-red-900/20 rounded-lg">
-                エラー: {error}
-                <button
-                    type="button"
-                    onClick={() => void fetchMessage()}
-                    className="mt-4 block mx-auto rounded bg-red-600 px-4 py-2 text-white hover:bg-red-700"
-                >
-                    再試行
-                </button>
-            </div>
-        );
-    } else {
-        content = (
-            <div
-                className="text-2xl font-semibold text-blue-600 dark:text-blue-400 p-6 bg-blue-50 dark:bg-blue-900/20 rounded-xl border-2 border-blue-200 dark:border-blue-700">
-                {message}
-            </div>
-        );
-    }
-
     return (
-        <div
-            className="font-sans flex items-center justify-center min-h-[calc(100vh-4rem)] bg-linear-to-br from-blue-50 to-indigo-100 dark:from-gray-900 dark:to-gray-800">
-            <main className="text-center p-8">
-                <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-12 max-w-md mx-auto">
-                    <h1 className="text-4xl font-bold mb-8 text-gray-800 dark:text-gray-200">
-                        multi-capital-blog
-                    </h1>
+        <main className="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-24">
+            <section className="max-w-3xl">
+                <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">
+                    Personal finance, beyond money
+                </p>
+                <h1 className="text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">
+                    人的資本と金融資産を、
+                    <span className="block text-blue-800">暮らしの視点で考える。</span>
+                </h1>
+                <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+                    お金だけでなく、知識や経験、健康、働く力も人生を支える資本です。
+                    それぞれをどう育て、活かしていくかを考えるブログです。
+                </p>
+            </section>
 
-                    <div className="mb-8">
-                        {content}
+            <section id="articles" aria-labelledby="articles-title" className="mt-20">
+                <div className="mb-6 flex items-end justify-between border-b border-slate-200 pb-4">
+                    <div>
+                        <p className="text-sm font-medium text-blue-700">読みもの</p>
+                        <h2 id="articles-title" className="mt-1 text-2xl font-bold text-slate-900">
+                            記事一覧
+                        </h2>
                     </div>
-
-                    <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">
-                        このメッセージはSQLiteデータベースから取得されています
-                    </p>
-
-                    <div className="text-xs text-gray-400 dark:text-gray-500">
-                        Next.js + TypeScript + Tailwind CSS + SQLite
-                    </div>
+                    <span className="text-sm text-slate-500">1件</span>
                 </div>
-            </main>
-        </div>
+
+                <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8">
+                    <p className="text-sm font-semibold text-blue-700">個人の資産形成</p>
+                    <h3 className="mt-3 text-2xl font-bold leading-snug text-slate-900">
+                        <Link
+                            href="/articles/human-capital-investing"
+                            className="underline decoration-transparent underline-offset-4 hover:decoration-blue-600"
+                        >
+                            人的資本をどう運用する？
+                        </Link>
+                    </h3>
+                    <p className="mt-3 max-w-3xl leading-7 text-slate-600">
+                        自分の「稼ぐ力」を育て、守り、金融資産と組み合わせる。
+                        個人の資産形成を人的資本の視点から考えます。
+                    </p>
+                    <Link
+                        href="/articles/human-capital-investing"
+                        className="mt-6 inline-flex font-semibold text-blue-800 hover:text-blue-950"
+                    >
+                        記事を読む <span aria-hidden="true" className="ml-2">→</span>
+                    </Link>
+                </article>
+            </section>
+        </main>
     );
 }

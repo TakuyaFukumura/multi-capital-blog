@@ -1,12 +1,14 @@
 import type {Metadata} from "next";
 import "./globals.css";
-import {DarkModeProvider} from "./components/DarkModeProvider";
 import Header from "./components/Header";
 import React from "react";
 
 export const metadata: Metadata = {
-    title: "基本Next.jsアプリ",
-    description: "SQLiteからメッセージを取得するシンプルなNext.jsアプリケーション",
+    title: {
+        default: "multi-capital-blog",
+        template: "%s | multi-capital-blog",
+    },
+    description: "個人の資産形成や人的資本について考えるブログです。",
 };
 
 export default function RootLayout({
@@ -16,12 +18,10 @@ export default function RootLayout({
 }>) {
     return (
         <html lang="ja">
-        <body className="antialiased">
-        <DarkModeProvider>
-            <Header/>
-            {children}
-        </DarkModeProvider>
-        </body>
+            <body className="antialiased">
+                <Header/>
+                {children}
+            </body>
         </html>
     );
 }
