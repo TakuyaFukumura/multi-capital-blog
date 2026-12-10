@@ -32,7 +32,6 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(within(accumulationSection).getByText(/テストやコードレビューのフィードバック/)).toBeTruthy();
         expect(within(accumulationSection).getByRole('heading', {level: 3, name: '能力'})).toBeTruthy();
         expect(within(accumulationSection).getByText(/曖昧な要件や障害対応/)).toBeTruthy();
-        expect(screen.getByRole('heading', {name: '人的資本は「稼ぐ力」の土台'})).toBeTruthy();
         expect(screen.getByRole('heading', {level: 2, name: '人的資本の運用方法'})).toBeTruthy();
         expect(screen.getByText(/持っている知識・技能・能力を棚卸しし/)).toBeTruthy();
         expect(screen.getByText(/一般的な考え方を紹介するもので/)).toBeTruthy();

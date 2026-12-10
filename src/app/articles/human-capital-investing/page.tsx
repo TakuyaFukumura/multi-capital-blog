@@ -119,17 +119,6 @@ export default function HumanCapitalInvestingArticle() {
                         </div>
                     </section>
 
-                    <section aria-labelledby="human-capital-foundation">
-                        <h2 id="human-capital-foundation" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
-                            人的資本は「稼ぐ力」の土台
-                        </h2>
-                        <p>
-                            仕事の専門性、経験、学び続ける力、周囲と協力する力、健康状態などは、働き方や収入の選択肢に影響します。
-                            ただし、年収だけで人的資本の価値が決まるわけではありません。仕事を選べる自由、働き続けられる健康、
-                            生活に合わせて働き方を変えられる柔軟さも大切な要素です。
-                        </p>
-                    </section>
-
                     <section aria-labelledby="human-capital-management">
                         <h2 id="human-capital-management" className="mb-4 border-l-4 border-blue-500 pl-4 text-2xl font-bold leading-tight text-gray-900 dark:border-blue-400 dark:text-slate-100">
                             人的資本の運用方法
