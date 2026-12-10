@@ -53,7 +53,7 @@ export default function HumanCapitalInvestingArticle() {
                             >
                                 [2]
                             </a>
-                            。こうした要素は、働く力や将来にわたって収入を得る力の基盤になります。
+                            。こうした要素は、働く力や、仕事を通じて賃金・報酬を得る力の基盤になります。
                         </p>
                         <div className="mt-6 space-y-4">
                             <section aria-labelledby="human-capital-knowledge">

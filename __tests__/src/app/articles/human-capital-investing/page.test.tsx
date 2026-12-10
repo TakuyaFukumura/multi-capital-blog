@@ -10,6 +10,7 @@ describe('HumanCapitalInvestingArticle', () => {
         expect(screen.getByRole('heading', {level: 1, name: '人的資本の運用について（個人版）'})).toBeTruthy();
         expect(screen.getByRole('heading', {level: 2, name: '人的資本とはなにか？'})).toBeTruthy();
         expect(screen.getByText(/教育・職業訓練・健康などへの投資を通じて人に蓄積され/)).toBeTruthy();
+        expect(screen.getByText(/仕事を通じて賃金・報酬を得る力の基盤/)).toBeTruthy();
         const definitionSection = screen.getByRole('region', {name: '人的資本とはなにか？'});
         expect(within(definitionSection).getByRole('heading', {level: 3, name: '知識'})).toBeTruthy();
         expect(within(definitionSection).getByText(/HTTPやネットワーク、データベース/)).toBeTruthy();
